@@ -1,14 +1,14 @@
 {
   "username": "Enrique002",
   "source": "https://github.com/users/Enrique002/contributions",
-  "generated_at": "2026-11-28T15:09:53Z",
+  "generated_at": "2026-11-29T15:12:36Z",
   "range": {
-    "start": "2025-11-23",
-    "end": "2026-11-28"
+    "start": "2025-11-30",
+    "end": "2026-11-29"
   },
-  "total_contributions": 660,
+  "total_contributions": 654,
   "totals_note": null,
-  "active_days": 288,
+  "active_days": 284,
   "current_streak": {
     "length": 0,
     "start": null,
@@ -25,41 +25,6 @@
     "level": 4
   },
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2025-11-24",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2025-11-27",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-11-30",
       "count": 5,
@@ -1877,6 +1842,11 @@
     },
     {
       "date": "2026-11-28",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-29",
       "count": 0,
       "level": 0
     }
